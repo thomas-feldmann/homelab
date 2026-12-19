@@ -4,24 +4,10 @@ I run many of the services at home that others use the cloud for: files, calenda
 
 This page describes how it is built. It contains no code.
 
-```mermaid
-flowchart TB
-    I((Internet))
-    V[Rented server<br>websites, game servers, sign-in]
-    subgraph home [Home network]
-        M[Main server, Unraid<br>about 85 containers, virtual machines]
-        S[Synology NAS<br>standby services, second DNS server]
-        P[Proxmox server<br>virtual machines, Kubernetes, copies]
-        C[PC, laptop, phone]
-    end
-    B[(Encrypted backup<br>in a data centre)]
-    I --- V
-    V -- encrypted tunnel --- M
-    C --- M
-    M -- every night --> S
-    M -- every night --> P
-    M -- every day --> B
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/overview-dark.svg">
+  <img src="images/overview-light.svg" width="960" alt="The main server in the middle of the home network. It is connected to a rented server through an encrypted tunnel, saves an encrypted off-site backup every day and copies its services to the standby server and the Proxmox server every night. PC, laptop and phone use the main server.">
+</picture>
 
 ## Machines
 

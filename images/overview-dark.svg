@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Homelab: main server, standby server, Proxmox server, rented server and encrypted backup" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>Homelab: main server, standby server, Proxmox server, rented server and encrypted backup</title>
+<rect width="960" height="560" rx="12" fill="#0d1117"/>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#7d8590"/></marker>
+<marker id="blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#4493f8"/></marker>
+<marker id="green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#3fb950"/></marker>
+<marker id="orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#f0883e"/></marker>
+<marker id="purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#ab7df8"/></marker>
+</defs>
+<rect x="24" y="170" width="912" height="366" rx="14" fill="#10161e" stroke="#3d444d" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="44" y="198" font-size="12" fill="#9198a1" font-weight="600" text-anchor="start">HOME NETWORK</text>
+<rect x="44" y="28" width="270" height="108" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/>
+<path d="M45 42v80" stroke="#ab7df8" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(62 44) scale(1.15)" fill="none" stroke="#ab7df8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 3 4 6.5 4 10s-1 7-4 10c-3-3-4-6.5-4-10s1-7 4-10z"/></g>
+<text x="100" y="63" font-size="16" fill="#f0f6fc" font-weight="600" text-anchor="start">Rented server</text>
+<text x="64" y="94" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">Websites, game servers,</text>
+<text x="64" y="115" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">central sign-in</text>
+<rect x="646" y="28" width="270" height="108" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/>
+<path d="M647 42v80" stroke="#3fb950" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(664 44) scale(1.15)" fill="none" stroke="#3fb950" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4M12 15v2"/></g>
+<text x="702" y="63" font-size="16" fill="#f0f6fc" font-weight="600" text-anchor="start">Off-site backup</text>
+<text x="666" y="94" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">Encrypted, in a data centre</text>
+<text x="666" y="115" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">7 daily, 4 weekly, 6 monthly</text>
+<rect x="330" y="222" width="300" height="130" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/>
+<path d="M331 236v102" stroke="#4493f8" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(348 238) scale(1.15)" fill="none" stroke="#4493f8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="7" rx="1.5"/><rect x="2" y="14" width="20" height="7" rx="1.5"/><path d="M6 6.5h.01M6 17.5h.01M11 6.5h7M11 17.5h7"/></g>
+<text x="386" y="257" font-size="16" fill="#f0f6fc" font-weight="600" text-anchor="start">Main server</text>
+<text x="350" y="288" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">Unraid, 128 TB, two parity disks</text>
+<text x="350" y="309" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">About 85 containers</text>
+<text x="350" y="330" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">Virtual machines</text>
+<rect x="44" y="402" width="270" height="108" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/>
+<path d="M45 416v80" stroke="#f0883e" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(62 418) scale(1.15)" fill="none" stroke="#f0883e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6v9M12 6v9M16 6v9M8 18.5h.01"/></g>
+<text x="100" y="437" font-size="16" fill="#f0f6fc" font-weight="600" text-anchor="start">Standby server</text>
+<text x="64" y="468" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">Synology NAS, takes over after</text>
+<text x="64" y="489" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">ten minutes, second DNS server</text>
+<rect x="345" y="402" width="270" height="108" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/>
+<path d="M346 416v80" stroke="#9198a1" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(363 418) scale(1.15)" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></g>
+<text x="401" y="437" font-size="16" fill="#f0f6fc" font-weight="600" text-anchor="start">Devices</text>
+<text x="365" y="468" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">PC, laptop, phone</text>
+<rect x="646" y="402" width="270" height="108" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/>
+<path d="M647 416v80" stroke="#f0883e" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(664 418) scale(1.15)" fill="none" stroke="#f0883e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></g>
+<text x="702" y="437" font-size="16" fill="#f0f6fc" font-weight="600" text-anchor="start">Proxmox server</text>
+<text x="666" y="468" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">Virtual machines, Kubernetes,</text>
+<text x="666" y="489" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">copies of 23 services</text>
+<path d="M179 142V264Q179 276 191 276H322" fill="none" stroke="#ab7df8" stroke-width="2" marker-end="url(#purple)" marker-start="url(#purple)"/>
+<text x="195" y="264" font-size="12.5" fill="#ab7df8" font-weight="600" text-anchor="start">encrypted tunnel</text>
+<path d="M638 276H769Q781 276 781 264V144" fill="none" stroke="#3fb950" stroke-width="2" marker-end="url(#green)"/>
+<text x="765" y="264" font-size="12.5" fill="#3fb950" font-weight="600" text-anchor="end">every day</text>
+<path d="M322 320H191Q179 320 179 332V394" fill="none" stroke="#f0883e" stroke-width="2" marker-end="url(#orange)"/>
+<text x="195" y="310" font-size="12.5" fill="#f0883e" font-weight="600" text-anchor="start">every night</text>
+<path d="M638 320H769Q781 320 781 332V394" fill="none" stroke="#f0883e" stroke-width="2" marker-end="url(#orange)"/>
+<text x="765" y="310" font-size="12.5" fill="#f0883e" font-weight="600" text-anchor="end">every night</text>
+<path d="M480 360V394" fill="none" stroke="#7d8590" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+</svg>
