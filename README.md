@@ -36,6 +36,12 @@ This page describes how it is built. It contains no code.
 - My own DNS server with an ad filter runs on two devices. The second one copies the settings of the first every 15 minutes. If one fails, the internet keeps working.
 - New systems are installed over the network. Ansible sets up my test systems with different Linux distributions.
 
+## A Windows gaming PC inside a virtual machine
+
+The Proxmox machine is also my Windows PC. Its graphics card, an AMD Radeon RX 6600 XT, is handed over to a Windows 11 virtual machine with IOMMU passthrough (VFIO). Windows uses the real card with the normal AMD driver, not an emulated one.
+
+The monitor, mouse and keyboard belong to this virtual machine, and it starts together with the computer. I sit down and play as on any other Windows PC, while Proxmox runs underneath and keeps the other systems going. Because the only graphics card belongs to Windows, I manage Proxmox itself in the browser.
+
 ## What happens when something fails
 
 | Failure | What happens |
