@@ -26,8 +26,8 @@
 <path d="M331 236v102" stroke="#4493f8" stroke-width="4" stroke-linecap="round"/>
 <g transform="translate(348 238) scale(1.15)" fill="none" stroke="#4493f8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="7" rx="1.5"/><rect x="2" y="14" width="20" height="7" rx="1.5"/><path d="M6 6.5h.01M6 17.5h.01M11 6.5h7M11 17.5h7"/></g>
 <text x="386" y="257" font-size="16" fill="#f0f6fc" font-weight="600" text-anchor="start">Main server</text>
-<text x="350" y="288" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">Unraid, 128 TB, two parity disks</text>
-<text x="350" y="309" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">About 85 containers</text>
+<text x="350" y="288" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">Unraid, two parity disks</text>
+<text x="350" y="309" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">Docker containers</text>
 <text x="350" y="330" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">Virtual machines</text>
 <rect x="44" y="402" width="270" height="108" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/>
 <path d="M45 416v80" stroke="#f0883e" stroke-width="4" stroke-linecap="round"/>
@@ -45,7 +45,7 @@
 <g transform="translate(664 418) scale(1.15)" fill="none" stroke="#f0883e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></g>
 <text x="702" y="437" font-size="16" fill="#f0f6fc" font-weight="600" text-anchor="start">Proxmox server</text>
 <text x="666" y="468" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">Virtual machines, Kubernetes,</text>
-<text x="666" y="489" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">copies of 23 services</text>
+<text x="666" y="489" font-size="13.5" fill="#9198a1" font-weight="400" text-anchor="start">copies of more services</text>
 <path d="M179 142V264Q179 276 191 276H322" fill="none" stroke="#ab7df8" stroke-width="2" marker-end="url(#purple)" marker-start="url(#purple)"/>
 <text x="195" y="264" font-size="12.5" fill="#ab7df8" font-weight="600" text-anchor="start">encrypted tunnel</text>
 <path d="M638 276H769Q781 276 781 264V144" fill="none" stroke="#3fb950" stroke-width="2" marker-end="url(#green)"/>

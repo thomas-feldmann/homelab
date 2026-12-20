@@ -13,9 +13,9 @@ This page describes how it is built. It contains no code.
 
 | Machine | What it does |
 |---|---|
-| **Main server** | Unraid on an Intel Core i5-12600K with 64 GB of RAM. Eight data disks with 128 TB in total, plus two parity disks, so two disks can fail at the same time. It runs about 85 Docker containers and several virtual machines. |
+| **Main server** | Unraid with dual parity, so two disks can fail at the same time. It runs Docker containers and virtual machines. |
 | **Standby server** | A Synology NAS. If the main server does not answer for more than ten minutes, it starts the most important services on its own. |
-| **Virtualisation** | Proxmox VE on an AMD Ryzen 5 1600 with 32 GB of RAM. It runs test systems and a small Kubernetes cluster, and holds copies of 23 more services that I can start by hand. |
+| **Virtualisation** | Proxmox VE on a separate computer. It runs test systems and a small Kubernetes cluster, and holds copies of more services that I can start by hand. |
 | **Server on the internet** | A rented server with Debian. It runs my websites, the game servers of [Ant Wars](https://ant-wars.org/?ref=github) and a central sign-in for my services. |
 
 ## Services
@@ -38,7 +38,7 @@ This page describes how it is built. It contains no code.
 
 ## A Windows gaming PC inside a virtual machine
 
-The Proxmox machine is also my Windows PC. Its graphics card, an AMD Radeon RX 6600 XT, is handed over to a Windows 11 virtual machine with IOMMU passthrough (VFIO). Windows uses the real card with the normal AMD driver, not an emulated one.
+The Proxmox machine is also my Windows PC. Its graphics card is handed over to a Windows 11 virtual machine with IOMMU passthrough (VFIO). Windows uses the real card with the normal driver, not an emulated one.
 
 The monitor, mouse and keyboard belong to this virtual machine, and it starts together with the computer. I sit down and play as on any other Windows PC, while Proxmox runs underneath and keeps the other systems going. Because the only graphics card belongs to Windows, I manage Proxmox itself in the browser.
 
